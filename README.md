@@ -3,7 +3,7 @@
 ## Installation
 
 ```sh
-yarn add @contaazul/sanitize-url --registry http://npm.cicd.contaazul.local
+yarn add @contaazul/sanitize-url --registry https://npm.cicd.internal.contaazul.com
 ```
 
 ## Usage

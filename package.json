@@ -56,7 +56,7 @@
     "collectCoverage": true
   },
   "publishConfig": {
-    "registry": "http://npm.cicd.contaazul.local"
+    "registry": "https://npm.cicd.internal.contaazul.com"
   },
   "packageManager": "yarn@4.12.0",
   "selfEngines": {
